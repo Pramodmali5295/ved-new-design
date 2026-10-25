@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, MapPin, Sparkles, Award, Globe, Copy, Check, ShieldCheck, Flag, Users } from 'lucide-react';
+import { Mail, Sparkles, Award, Globe, Copy, Check, ShieldCheck, Flag, Users } from 'lucide-react';
 import { useGsapReveal } from '@/hooks/useGsapAnimations';
 
 export default function Contact() {
@@ -163,15 +163,15 @@ export default function Contact() {
               </div>
             </div>
 
-            <div className="lg:col-span-4 flex flex-col items-start lg:items-end justify-center">
+            <div className="lg:col-span-4 flex flex-col items-stretch sm:items-start lg:items-end justify-center w-full">
               <a
                 href={`mailto:${email}?subject=Partnership%20%26%20Sponsorship%20Inquiry%20-%20Ved%20Sarma%20Sarkar`}
-                className="inline-flex items-center gap-2 rounded-full border border-[#a8895c] bg-[#a8895c] px-7 py-3.5 font-sans text-xs uppercase tracking-widest font-bold text-[#2d2418] hover:bg-[#c2a372] transition-all shadow-xl min-h-[46px]"
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-[#a8895c] bg-[#a8895c] px-7 py-3.5 font-sans text-xs uppercase tracking-widest font-bold text-[#2d2418] hover:bg-[#c2a372] transition-all shadow-xl min-h-[46px] w-full sm:w-auto text-center"
               >
                 <Mail size={15} />
                 <span>Initiate Partnership</span>
               </a>
-              <p className="mt-3 font-sans text-[11px] text-[#d9cdb8]/60 text-left lg:text-right">
+              <p className="mt-3 font-sans text-[11px] text-[#d9cdb8]/60 text-center sm:text-left lg:text-right">
                 Responses typically within 24–48 hours.
               </p>
             </div>

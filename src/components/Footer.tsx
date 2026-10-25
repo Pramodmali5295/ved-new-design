@@ -25,7 +25,7 @@ export default function Footer({ onNavigate }: FooterProps) {
             <div>
               <button
                 onClick={() => onNavigate('home')}
-                className="font-display text-2xl sm:text-3xl tracking-[0.16em] text-white hover:text-[#e6c994] transition-colors text-left font-normal"
+                className="font-display text-xl xxs:text-2xl sm:text-3xl tracking-[0.12em] xxs:tracking-[0.16em] text-white hover:text-[#e6c994] transition-colors text-left font-normal"
               >
                 VED SARMA SARKAR
               </button>

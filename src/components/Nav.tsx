@@ -107,7 +107,7 @@ export default function Nav({ currentPage, onNavigate }: NavProps) {
         <button
           ref={brandRef}
           onClick={() => handleLinkClick('home')}
-          className="font-display text-sm sm:text-base lg:text-lg tracking-[0.14em] sm:tracking-[0.2em] font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ffffff] via-[#f0c775] to-[#e6c994] hover:from-[#ffffff] hover:via-[#ffe4a0] hover:to-[#f0c775] transition-all text-left whitespace-nowrap shrink-0 drop-shadow-[0_2px_14px_rgba(240,199,117,0.4)] flex items-center gap-2 mr-6 sm:mr-8 xl:mr-12"
+          className="font-display text-xs xxs:text-sm sm:text-base lg:text-lg tracking-[0.10em] xxs:tracking-[0.14em] sm:tracking-[0.2em] font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ffffff] via-[#f0c775] to-[#e6c994] hover:from-[#ffffff] hover:via-[#ffe4a0] hover:to-[#f0c775] transition-all text-left whitespace-nowrap shrink-0 drop-shadow-[0_2px_14px_rgba(240,199,117,0.4)] flex items-center gap-2 mr-2 xs:mr-4 sm:mr-8 xl:mr-12"
         >
           <span>VED SARMA SARKAR</span>
         </button>
@@ -164,7 +164,7 @@ export default function Nav({ currentPage, onNavigate }: NavProps) {
           <div className="flex items-center justify-between px-3.5 xxs:px-4 sm:px-6 py-3.5 sm:py-4 border-b border-white/15 shrink-0 bg-[#1a130c]">
             <button
               onClick={() => handleLinkClick('home')}
-              className="font-display text-sm sm:text-base tracking-[0.14em] font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ffffff] via-[#f0c775] to-[#e6c994] text-left"
+              className="font-display text-xs xxs:text-sm sm:text-base tracking-[0.10em] xxs:tracking-[0.14em] font-bold text-transparent bg-clip-text bg-gradient-to-r from-[#ffffff] via-[#f0c775] to-[#e6c994] text-left"
             >
               VED SARMA SARKAR
             </button>

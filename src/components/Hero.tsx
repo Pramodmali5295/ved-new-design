@@ -129,7 +129,7 @@ export default function Hero({ onNavigate }: HeroProps) {
     <section
       ref={heroRef}
       id="hero"
-      className="relative min-h-[100svh] min-h-[100dvh] w-full overflow-hidden bg-[#140e08] flex items-center justify-center pt-20 xxs:pt-22 xs:pt-24 sm:pt-28 lg:pt-32 pb-10 xxs:pb-12 sm:pb-16 lg:pb-20 select-none"
+      className="relative min-h-[100svh] min-h-[100dvh] w-full overflow-hidden bg-[#140e08] flex items-center justify-center pt-20 xs:pt-24 sm:pt-28 lg:pt-32 pb-8 xs:pb-12 sm:pb-16 lg:pb-20 select-none"
     >
       {/* CINEMATIC FULL-BLEED ORIGINAL QUALITY BACKGROUND HERO VIDEO */}
       <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none z-0">
@@ -172,7 +172,7 @@ export default function Hero({ onNavigate }: HeroProps) {
         {/* Main Name Heading - Fluid Typography Across Devices */}
         <h1
           ref={titleRef}
-          className="mt-2.5 xxs:mt-3.5 sm:mt-5 font-display text-3xl xxs:text-4xl xs:text-5xl sm:text-6xl md:text-7xl lg:text-8xl 2xl:text-9xl font-normal animate-text-shimmer tracking-tight drop-shadow-[0_8px_35px_rgba(0,0,0,1)] leading-[1.08] sm:leading-[1.06] text-center"
+          className="mt-2.5 xxs:mt-3.5 sm:mt-5 font-display text-2xl xxs:text-3xl xs:text-4xl sm:text-6xl md:text-7xl lg:text-8xl 2xl:text-9xl font-normal animate-text-shimmer tracking-tight drop-shadow-[0_8px_35px_rgba(0,0,0,1)] leading-[1.08] sm:leading-[1.06] text-center"
         >
           Ved Sarma Sarkar
         </h1>
@@ -225,29 +225,29 @@ export default function Hero({ onNavigate }: HeroProps) {
         {/* Key Metrics Strip - Responsive Grid Across Mobile & Desktop */}
         <div
           ref={metricsRef}
-          className="mt-5 sm:mt-9 pt-3.5 sm:pt-6 border-t border-[#f0c775]/30 grid grid-cols-3 gap-1 xxs:gap-1.5 xs:gap-2.5 sm:gap-6 w-full max-w-2xl mx-auto text-center"
+          className="mt-5 sm:mt-9 pt-3.5 sm:pt-6 border-t border-[#f0c775]/30 grid grid-cols-3 gap-1.5 xs:gap-2.5 sm:gap-6 w-full max-w-2xl mx-auto text-center"
         >
-          <div className="group/metric transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm p-1 xxs:p-1.5 sm:p-3 rounded-lg border border-white/5">
-            <div className="font-display text-xs xxs:text-sm xs:text-base sm:text-2xl text-[#f0c775] drop-shadow-md font-medium group-hover/metric:text-[#ffe4a0] transition-colors truncate">
+          <div className="group/metric transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm p-1.5 xs:p-2 sm:p-3 rounded-lg border border-white/5 flex flex-col justify-center">
+            <div className="font-display text-xs xxs:text-sm xs:text-base sm:text-2xl text-[#f0c775] drop-shadow-md font-medium group-hover/metric:text-[#ffe4a0] transition-colors leading-tight">
               Team India
             </div>
-            <div className="text-[6.5px] xxs:text-[7.5px] xs:text-[8.5px] sm:text-[11px] uppercase tracking-wider text-[#e8ded0] mt-0.5 font-medium leading-tight truncate">
+            <div className="text-[7.5px] xxs:text-[8.5px] xs:text-[9.5px] sm:text-[11px] uppercase tracking-wider text-[#e8ded0] mt-0.5 font-medium leading-tight break-words">
               Equestrian Eventing
             </div>
           </div>
-          <div className="group/metric transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm p-1 xxs:p-1.5 sm:p-3 rounded-lg border border-white/5">
-            <div className="font-display text-xs xxs:text-sm xs:text-base sm:text-2xl text-[#f0c775] drop-shadow-md font-medium group-hover/metric:text-[#ffe4a0] transition-colors truncate">
+          <div className="group/metric transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm p-1.5 xs:p-2 sm:p-3 rounded-lg border border-white/5 flex flex-col justify-center">
+            <div className="font-display text-xs xxs:text-sm xs:text-base sm:text-2xl text-[#f0c775] drop-shadow-md font-medium group-hover/metric:text-[#ffe4a0] transition-colors leading-tight">
               FEI Elite
             </div>
-            <div className="text-[6.5px] xxs:text-[7.5px] xs:text-[8.5px] sm:text-[11px] uppercase tracking-wider text-[#e8ded0] mt-0.5 font-medium leading-tight truncate">
+            <div className="text-[7.5px] xxs:text-[8.5px] xs:text-[9.5px] sm:text-[11px] uppercase tracking-wider text-[#e8ded0] mt-0.5 font-medium leading-tight break-words">
               International Circuit
             </div>
           </div>
-          <div className="group/metric transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm p-1 xxs:p-1.5 sm:p-3 rounded-lg border border-white/5">
-            <div className="font-display text-xs xxs:text-sm xs:text-base sm:text-2xl text-[#f0c775] drop-shadow-md font-medium group-hover/metric:text-[#ffe4a0] transition-colors truncate">
+          <div className="group/metric transition-transform duration-300 hover:scale-105 bg-black/40 backdrop-blur-sm p-1.5 xs:p-2 sm:p-3 rounded-lg border border-white/5 flex flex-col justify-center">
+            <div className="font-display text-xs xxs:text-sm xs:text-base sm:text-2xl text-[#f0c775] drop-shadow-md font-medium group-hover/metric:text-[#ffe4a0] transition-colors leading-tight">
               Silver &amp; Bronze
             </div>
-            <div className="text-[6.5px] xxs:text-[7.5px] xs:text-[8.5px] sm:text-[11px] uppercase tracking-wider text-[#e8ded0] mt-0.5 font-medium leading-tight truncate">
+            <div className="text-[7.5px] xxs:text-[8.5px] xs:text-[9.5px] sm:text-[11px] uppercase tracking-wider text-[#e8ded0] mt-0.5 font-medium leading-tight break-words">
               Podiums &amp; Medals
             </div>
           </div>

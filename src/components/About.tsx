@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { Sparkles, Maximize2, X } from 'lucide-react';
-import { PILLARS } from '../data';
 import { useGsapReveal } from '@/hooks/useGsapAnimations';
 import LazyVideo from '@/components/LazyVideo';
 
@@ -53,7 +52,7 @@ export default function About() {
             </div>
 
             {/* Inset Secondary Image - High Clearance Show Jumping Action Photo (ved-20.jpeg) */}
-            <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:-right-4 w-full sm:w-56 lg:w-60 overflow-hidden rounded-sm border-2 border-[#a8895c] bg-[#1a140e] shadow-2xl p-1 z-20">
+            <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:right-0 lg:-right-4 w-full sm:w-56 lg:w-60 overflow-hidden rounded-sm border-2 border-[#a8895c] bg-[#1a140e] shadow-2xl p-1 z-20">
               <div className="relative overflow-hidden bg-[#120d08] rounded-[1px]">
                 <img
                   src="/assets/ved-20.jpeg"

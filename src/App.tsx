@@ -153,7 +153,7 @@ function App() {
       <button
         onClick={scrollToTop}
         aria-label="Back to top"
-        className={`fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 h-10 w-10 sm:h-12 sm:w-12 rounded-full bg-[#18120b]/90 border border-[#f0c775]/60 text-[#f0c775] hover:bg-[#a8895c] hover:text-[#18120b] flex items-center justify-center backdrop-blur-md shadow-[0_4px_25px_rgba(0,0,0,0.6)] transition-all duration-500 hover:scale-110 active:scale-95 group ${
+        className={`fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-40 h-10 w-10 sm:h-12 sm:w-12 rounded-full bg-[#18120b]/90 border border-[#f0c775]/60 text-[#f0c775] hover:bg-[#a8895c] hover:text-[#18120b] flex items-center justify-center backdrop-blur-md shadow-[0_4px_25px_rgba(0,0,0,0.6)] transition-all duration-500 hover:scale-110 active:scale-95 group ${
           showScrollTop ? 'opacity-100 translate-y-0 pointer-events-auto' : 'opacity-0 translate-y-6 pointer-events-none'
         }`}
       >

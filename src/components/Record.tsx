@@ -63,12 +63,12 @@ export default function Record() {
           </div>
 
           {/* Stat 2 */}
-          <div className="gsap-stagger-item group/stat relative overflow-hidden rounded-sm border border-[#a8895c]/30 bg-[#251e16] p-4 sm:p-6 shadow-xl transition-all duration-500 hover:-translate-y-2 hover:border-[#f0c775]/70 hover:shadow-[0_24px_48px_rgba(0,0,0,0.85),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
+          <div className="gsap-stagger-item group/stat relative overflow-hidden rounded-sm border border-[#a8895c]/30 bg-[#251e16] p-3 xxs:p-4 sm:p-6 shadow-xl transition-all duration-500 hover:-translate-y-2 hover:border-[#f0c775]/70 hover:shadow-[0_24px_48px_rgba(0,0,0,0.85),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
             <div className="flex items-center justify-between">
-              <span className="font-display text-3xl xs:text-4xl sm:text-5xl font-bold text-[#e6c994] group-hover/stat:text-[#f0c775] transition-colors">
+              <span className="font-display text-2xl xxs:text-3xl xs:text-4xl sm:text-5xl font-bold text-[#e6c994] group-hover/stat:text-[#f0c775] transition-colors">
                 <GsapCounter end={100} suffix="%" />
               </span>
-              <div className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#a8895c] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500">
+              <div className="flex h-7 w-7 xxs:h-8 xxs:w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#a8895c] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500 shrink-0">
                 <CheckCircle2 size={18} />
               </div>
             </div>
@@ -83,12 +83,12 @@ export default function Record() {
           </div>
 
           {/* Stat 3 */}
-          <div className="gsap-stagger-item group/stat relative overflow-hidden rounded-sm border border-[#a8895c]/30 bg-[#251e16] p-4 sm:p-6 shadow-xl transition-all duration-500 hover:-translate-y-2 hover:border-[#f0c775]/70 hover:shadow-[0_24px_48px_rgba(0,0,0,0.85),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
+          <div className="gsap-stagger-item group/stat relative overflow-hidden rounded-sm border border-[#a8895c]/30 bg-[#251e16] p-3 xxs:p-4 sm:p-6 shadow-xl transition-all duration-500 hover:-translate-y-2 hover:border-[#f0c775]/70 hover:shadow-[0_24px_48px_rgba(0,0,0,0.85),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
             <div className="flex items-center justify-between">
-              <span className="font-display text-3xl xs:text-4xl sm:text-5xl font-bold text-[#e6c994] group-hover/stat:text-[#f0c775] transition-colors">
+              <span className="font-display text-2xl xxs:text-3xl xs:text-4xl sm:text-5xl font-bold text-[#e6c994] group-hover/stat:text-[#f0c775] transition-colors">
                 <GsapCounter end={1} />
               </span>
-              <div className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#a8895c] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500">
+              <div className="flex h-7 w-7 xxs:h-8 xxs:w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#a8895c] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500 shrink-0">
                 <Medal size={18} />
               </div>
             </div>
@@ -103,12 +103,12 @@ export default function Record() {
           </div>
 
           {/* Stat 4 */}
-          <div className="gsap-stagger-item group/stat relative overflow-hidden rounded-sm border border-[#a8895c]/30 bg-[#251e16] p-4 sm:p-6 shadow-xl transition-all duration-500 hover:-translate-y-2 hover:border-[#f0c775]/70 hover:shadow-[0_24px_48px_rgba(0,0,0,0.85),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
+          <div className="gsap-stagger-item group/stat relative overflow-hidden rounded-sm border border-[#a8895c]/30 bg-[#251e16] p-3 xxs:p-4 sm:p-6 shadow-xl transition-all duration-500 hover:-translate-y-2 hover:border-[#f0c775]/70 hover:shadow-[0_24px_48px_rgba(0,0,0,0.85),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
             <div className="flex items-center justify-between">
-              <span className="font-display text-3xl xs:text-4xl sm:text-5xl font-bold text-[#e6c994] group-hover/stat:text-[#f0c775] transition-colors">
+              <span className="font-display text-2xl xxs:text-3xl xs:text-4xl sm:text-5xl font-bold text-[#e6c994] group-hover/stat:text-[#f0c775] transition-colors">
                 <GsapCounter end={2} />
               </span>
-              <div className="flex h-8 w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#a8895c] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500">
+              <div className="flex h-7 w-7 xxs:h-8 xxs:w-8 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#a8895c] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500 shrink-0">
                 <Medal size={18} />
               </div>
             </div>
@@ -182,7 +182,7 @@ export default function Record() {
                           {r.date}
                         </span>
                         <span className="text-white/30">&bull;</span>
-                        <p className="font-sans text-xs sm:text-sm font-semibold text-white/95 truncate">{r.event}</p>
+                        <p className="font-sans text-xs sm:text-sm font-semibold text-white/95 break-words line-clamp-2 sm:line-clamp-none">{r.event}</p>
                       </div>
                       <span className={`inline-flex items-center self-start rounded-full border px-2 sm:px-2.5 py-0.5 text-[9px] sm:text-[10px] font-sans font-semibold uppercase tracking-wider ${badge.bg}`}>
                         {r.result}

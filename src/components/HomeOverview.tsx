@@ -80,14 +80,14 @@ export default function HomeOverview({ onNavigate }: HomeOverviewProps) {
               <div className="mt-6 flex flex-col xs:flex-row flex-wrap items-center justify-center gap-3 sm:gap-4 w-full">
                 <button
                   onClick={() => onNavigate('about')}
-                  className="btn-shimmer group inline-flex items-center justify-center gap-2 rounded-full bg-[#a8895c] px-5 py-2.5 font-sans text-xs uppercase tracking-wider text-[#2d2418] font-bold transition-all hover:bg-[#c2a372] shadow-md hover:scale-105 active:scale-95 min-h-[42px]"
+                  className="btn-shimmer group inline-flex items-center justify-center gap-2 rounded-full bg-[#a8895c] px-5 py-2.5 font-sans text-xs uppercase tracking-wider text-[#2d2418] font-bold transition-all hover:bg-[#c2a372] shadow-md hover:scale-105 active:scale-95 min-h-[42px] w-full xs:w-auto"
                 >
                   <span>About Ved</span>
                   <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
                 </button>
                 <button
                   onClick={() => onNavigate('making')}
-                  className="btn-shimmer group inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-black/40 px-5 py-2.5 font-sans text-xs uppercase tracking-wider text-[#d9cdb8] transition-all hover:border-[#a8895c] hover:text-[#e6c994] min-h-[42px]"
+                  className="btn-shimmer group inline-flex items-center justify-center gap-2 rounded-full border border-white/20 bg-black/40 px-5 py-2.5 font-sans text-xs uppercase tracking-wider text-[#d9cdb8] transition-all hover:border-[#a8895c] hover:text-[#e6c994] min-h-[42px] w-full xs:w-auto"
                 >
                   <span>The Journey &amp; Record</span>
                   <ArrowRight size={14} className="transition-transform group-hover:translate-x-1" />
@@ -117,12 +117,12 @@ export default function HomeOverview({ onNavigate }: HomeOverviewProps) {
                 </div>
               </div>
 
-              <div className="group/stat rounded-sm bg-[#251e16] border border-white/10 p-3.5 sm:p-5 shadow-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-[#f0c775]/70 hover:shadow-[0_20px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
+              <div className="group/stat rounded-sm bg-[#251e16] border border-white/10 p-2.5 xxs:p-3.5 sm:p-5 shadow-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-[#f0c775]/70 hover:shadow-[0_20px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
                 <div className="flex items-center justify-between">
-                  <span className="font-display text-2xl xs:text-3xl sm:text-4xl text-[#e6c994] font-bold group-hover/stat:text-[#f0c775] transition-colors">
+                  <span className="font-display text-xl xxs:text-2xl xs:text-3xl sm:text-4xl text-[#e6c994] font-bold group-hover/stat:text-[#f0c775] transition-colors">
                     <GsapCounter end={100} suffix="%" duration={0.6} />
                   </span>
-                  <div className="flex h-7 w-7 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#e6c994] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500">
+                  <div className="flex h-6 w-6 xxs:h-7 xxs:w-7 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#e6c994] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500 shrink-0">
                     <CheckCircle2 size={16} />
                   </div>
                 </div>
@@ -136,12 +136,12 @@ export default function HomeOverview({ onNavigate }: HomeOverviewProps) {
                 </div>
               </div>
 
-              <div className="group/stat rounded-sm bg-[#251e16] border border-white/10 p-3.5 sm:p-5 shadow-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-[#f0c775]/70 hover:shadow-[0_20px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
+              <div className="group/stat rounded-sm bg-[#251e16] border border-white/10 p-2.5 xxs:p-3.5 sm:p-5 shadow-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-[#f0c775]/70 hover:shadow-[0_20px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
                 <div className="flex items-center justify-between">
-                  <span className="font-display text-2xl xs:text-3xl sm:text-4xl text-[#e6c994] font-bold group-hover/stat:text-[#f0c775] transition-colors">
+                  <span className="font-display text-xl xxs:text-2xl xs:text-3xl sm:text-4xl text-[#e6c994] font-bold group-hover/stat:text-[#f0c775] transition-colors">
                     <GsapCounter end={1} duration={0.6} />
                   </span>
-                  <div className="flex h-7 w-7 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#e6c994] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500">
+                  <div className="flex h-6 w-6 xxs:h-7 xxs:w-7 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#e6c994] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500 shrink-0">
                     <Medal size={16} />
                   </div>
                 </div>
@@ -155,12 +155,12 @@ export default function HomeOverview({ onNavigate }: HomeOverviewProps) {
                 </div>
               </div>
 
-              <div className="group/stat rounded-sm bg-[#251e16] border border-white/10 p-3.5 sm:p-5 shadow-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-[#f0c775]/70 hover:shadow-[0_20px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
+              <div className="group/stat rounded-sm bg-[#251e16] border border-white/10 p-2.5 xxs:p-3.5 sm:p-5 shadow-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-[#f0c775]/70 hover:shadow-[0_20px_40px_rgba(0,0,0,0.8),0_0_25px_rgba(240,199,117,0.18)] flex flex-col justify-between cursor-default">
                 <div className="flex items-center justify-between">
-                  <span className="font-display text-2xl xs:text-3xl sm:text-4xl text-[#e6c994] font-bold group-hover/stat:text-[#f0c775] transition-colors">
+                  <span className="font-display text-xl xxs:text-2xl xs:text-3xl sm:text-4xl text-[#e6c994] font-bold group-hover/stat:text-[#f0c775] transition-colors">
                     <GsapCounter end={2} duration={0.6} />
                   </span>
-                  <div className="flex h-7 w-7 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#e6c994] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500">
+                  <div className="flex h-6 w-6 xxs:h-7 xxs:w-7 sm:h-9 sm:w-9 items-center justify-center rounded-full bg-[#a8895c]/20 text-[#e6c994] group-hover/stat:scale-110 group-hover/stat:bg-[#a8895c]/35 transition-all duration-500 shrink-0">
                     <Medal size={16} />
                   </div>
                 </div>
