@@ -1,6 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import { createPortal } from 'react-dom';
-import { Play, Maximize2, X, ChevronLeft, ChevronRight, Film, Image as ImageIcon, Sparkles } from 'lucide-react';
+import { Play, Maximize2, X, ChevronLeft, ChevronRight, Film, Image as ImageIcon, Sparkles, ExternalLink } from 'lucide-react';
 import { VIDEOS, GALLERY_ITEMS } from '@/data';
 import { useGsapReveal } from '@/hooks/useGsapAnimations';
 import LazyVideo from '@/components/LazyVideo';
@@ -221,6 +221,18 @@ export default function ActionGallery() {
                       &ldquo;Our long-term goal is the 2030 Asian Games and the 2032 Olympics.&rdquo;
                     </blockquote>
                   </div>
+                </div>
+
+                <div className="mt-6">
+                  <a
+                    href="https://timesofindia.indiatimes.com/sports/more-sports/meet-ved-sarma-sarkar-indias-young-equestrian-talent-dreaming-of-2032-olympics/articleshow/135881665.cms"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group inline-flex items-center gap-2.5 rounded-full bg-[#a8895c] px-5 sm:px-6 py-2.5 font-sans text-xs uppercase tracking-wider text-[#2d2418] font-bold transition-all hover:bg-[#c2a372] shadow-lg hover:scale-105 active:scale-95 min-h-[42px]"
+                  >
+                    <span>Read Full Article on The Times of India</span>
+                    <ExternalLink size={14} className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                  </a>
                 </div>
               </div>
             </div>
